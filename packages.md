@@ -49,7 +49,7 @@ Package         | Size
 Package         | Size
 ----------------|-------------------
 nuxt-edge       |[![nuxt-edge][nuxt-edge]][nuxt-edge-href]
-nuxt-start-edge |[![nuxt-start-edge][nuxt-edge-start]][nuxt-start-edge-href]
+nuxt-start-edge |[![nuxt-start-edge][nuxt-start-edge]][nuxt-start-edge-href]
 
 [nuxt-edge]: https://flat.badgen.net/packagephobia/install/nuxt-edge
 [nuxt-edge-href]: https://packagephobia.now.sh/result?p=nuxt-edge
