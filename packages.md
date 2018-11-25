@@ -54,8 +54,8 @@ nuxt-start-edge |[![nuxt-start-edge][nuxt-edge-start]][nuxt-start-edge-href]
 [nuxt-edge]: https://flat.badgen.net/packagephobia/install/nuxt-edge
 [nuxt-edge-href]: https://packagephobia.now.sh/result?p=nuxt-edge
 
-[nuxt-edge-start]: https://flat.badgen.net/packagephobia/install/nuxt-start-edge
-[nuxt-edge-start-href]: https://packagephobia.now.sh/result?p=nuxt-start-edge
+[nuxt-start-edge]: https://flat.badgen.net/packagephobia/install/nuxt-start-edge
+[nuxt-start-edge-href]: https://packagephobia.now.sh/result?p=nuxt-start-edge
 
 ## Core packages
 
