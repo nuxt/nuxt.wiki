@@ -1,3 +1,4 @@
 Welcome to the nuxt.js wiki!
 
-- [Nuxt packages](/packages)
+- [Nuxt packages](/nuxt/nuxt.js/wiki/Packages)
+- [Upgrade Troubleshot](/nuxt/nuxt.js/wiki/Upgrade-Troubleshot)
