@@ -31,3 +31,8 @@ Here is a listing of dependencies we had to pin to old semver-major:
 - memory-fs@0.5.0 (deprecated)
   - Reason: ?
   - https://github.com/webpack/memory-fs/releases/tag/v0.5.0
+- memory-fs@0.5.0 (deprecated)
+  - Reason: ?
+  - https://github.com/webpack/memory-fs/releases/tag/v0.5.0
+- @babel/parser (devDependency)
+  - Reason: Breaks eslint
